@@ -8,7 +8,7 @@ Each script implements one analysis from the Methods, on a single example flight
 - **`GLM_wbg.m`** — Poisson GLM predicting single-unit spike counts from kinematic features.
 - **`cos_sim_decay_wbg_lag.m`** — Decay of population activity (cosine similarity) as a function of wingbeat lag within a flight.
 - **`cross_path_wb_phase_decoding.m`** — OLS decoding of wingbeat phase (sine/cosine) trained on one flight path and tested on another.
-- **`dim_analysis_PCA_PR.m`** — PCA-based dimensionality of population activity within the wingbeat cycle (EV90, participation ratio, extended participation ratio).
+- **`dim_analysis_PCA_PR.m`** — PCA-based dimensionality of population activity (EV90, participation ratio, extended participation ratio).
 - **`PCA_noise_model.m`** — Flight-subsampling noise model for EV90, fit with an exponential decay.
 - **`FFratio_dim_sweep.m`** — EV90 recomputed while sweeping the unit consistency threshold (FFth).
 ## Requirements
